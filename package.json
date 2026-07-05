@@ -1,0 +1,5 @@
+{
+  "name": "agency-fixture-echo-agent",
+  "private": true,
+  "description": "Fixture de teste do PRP-011 (agency) — sem \"type\":\"module\" de propósito, para não herdar ESM do package.json de quem o hospeda."
+}
